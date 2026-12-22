@@ -60,7 +60,7 @@ module "api_heroku" {
 
   web_dyno_size        = "standard-2x"
   web_dyno_quantity    = 2
-  worker_dyno_size     = "standard-2x"
+  worker_dyno_size     = "standard-2x" // DANDI - "performance-m"
   worker_dyno_quantity = 1
   postgresql_plan      = "standard-0"
   cloudamqp_plan       = "ermine" // "squirrel-1"
